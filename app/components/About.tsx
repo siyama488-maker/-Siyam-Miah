@@ -24,7 +24,7 @@ export function About() {
         <p>
           I&apos;m a{" "}
           <span className="font-semibold text-sky-300">
-            3rd semester Telecommunication Technology student
+            Telecommunication Technology student
           </span>{" "}
           at Tangail Polytechnic Institute. I enjoy understanding how signals,
           data, and devices connect people across the world.
